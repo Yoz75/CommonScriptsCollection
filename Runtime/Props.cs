@@ -11,7 +11,7 @@ namespace CSC
         /// <returns>self clone as object</returns>
         public virtual object Clone()
         {
-            return MemberwiseClone();
+            return Instantiate(this);
         }
     }
 }

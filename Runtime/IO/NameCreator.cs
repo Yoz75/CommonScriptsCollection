@@ -15,7 +15,7 @@ namespace CSC.IO
         /// <returns>unique name</returns>
         public static string CreateUniqueName(GameObject gameObject)
         {
-            return gameObject.scene.name + gameObject.name + gameObject.GetInstanceID();
+            return gameObject.scene.name + gameObject.name + gameObject.GetEntityId();
         }
     }
 }
