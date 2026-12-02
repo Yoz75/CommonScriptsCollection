@@ -24,7 +24,7 @@ namespace CSC
 
         public static GameDifficulty Instance { get; private set; }
 
-        public float Difficuly
+        public float Difficulty
         {
             get
             {
