@@ -1,13 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-/*
-     
-    Clone of CSC.MusicPlayer, but changed (i'll add it to new csc version)
- 
- */
-
-namespace SpS
+namespace CSC
 {
     [RequireComponent(typeof(AudioSource))]
     public class MusicPlayer : MonoBehaviour
